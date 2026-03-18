@@ -1,0 +1,25 @@
+2026-03-18 10:58:50,654 - INFO - Starting with ETL pipeline....
+2026-03-18 10:58:50,656 - INFO - Extracting data from CSV File
+2026-03-18 10:58:50,665 - INFO - Data extracted successfully!
+2026-03-18 10:58:50,665 - INFO - Total rows extracted: 891
+2026-03-18 10:58:50,667 - INFO - Missing values before cleaning:
+PassengerId      0
+Survived         0
+Pclass           0
+Name             0
+Sex              0
+Age            177
+SibSp            0
+Parch            0
+Ticket           0
+Fare             0
+Cabin          687
+Embarked         2
+dtype: int64
+2026-03-18 10:58:50,667 - INFO - Starting data transformation
+2026-03-18 10:58:50,675 - INFO - Data transformtion completed successfully!
+2026-03-18 10:58:50,675 - INFO - Rows after cleaning: 714
+2026-03-18 10:58:50,675 - INFO - Loading data into SQLite database
+2026-03-18 10:58:50,690 - INFO - Totals rows loaded in database: 714
+2026-03-18 10:58:50,690 - INFO - Survival count: [(0, 424), (1, 290)]
+2026-03-18 10:58:50,690 - INFO - Data loaded successfully!
